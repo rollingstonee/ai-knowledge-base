@@ -1,0 +1,99 @@
+/* JSON Schema 2020-12 (Swagger UI 5 + FastAPI 0.139+) */
+.swagger-ui section.models article.json-schema-2020-12 {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.swagger-ui section.models .json-schema-2020-12-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: #f9fafb;
+}
+
+.swagger-ui section.models .json-schema-2020-12__title {
+  color: #111827;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.swagger-ui section.models .json-schema-2020-12-expand-deep-button {
+  color: #4b5563 !important;
+  background: transparent !important;
+  border: none;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0 0 0 8px;
+  margin-left: auto;
+  cursor: pointer;
+  opacity: 1 !important;
+}
+
+.swagger-ui section.models .json-schema-2020-12-expand-deep-button:hover {
+  color: #111827 !important;
+  text-decoration: underline;
+}
+
+.swagger-ui section.models .json-schema-2020-12-body {
+  padding: 12px 16px;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+}
+
+.swagger-ui section.models .json-schema-2020-12-json-viewer__name--primary {
+  color: #374151;
+}
+
+.swagger-ui section.models .json-schema-2020-12-json-viewer__value--primary {
+  color: #2563eb;
+}
+
+/* Legacy model-box (older Swagger UI) */
+section.models {
+  margin-top: 24px;
+}
+
+section.models > h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+section.models .model-container {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+section.models .model-box-control {
+  display: flex !important;
+  align-items: center;
+  width: 100%;
+  padding: 12px 16px !important;
+  background: #f9fafb !important;
+  border: none;
+}
+
+section.models .model-toggle {
+  color: #4b5563 !important;
+  opacity: 1 !important;
+}
+
+section.models .model-title__text {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+section.models .model-jump-to-path {
+  display: none;
+}

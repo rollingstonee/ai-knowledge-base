@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Knowledge Base</title>
+  <link rel="stylesheet" href="/static/dashboard.css?v=2">
+</head>
+<body>
+  <div class="header">
+    <h1>AI Knowledge Base</h1>
+    <p>Просмотр процесса чанков, эмбеддингов и RAG-поиска</p>
+  </div>
+
+  <div class="controls">
+    <div class="control-group">
+      <span class="control-label">1. Документ</span>
+      <input type="file" id="upload" accept=".txt,.md" hidden>
+      <button type="button" id="upload-btn">📁 Выбрать файл</button>
+      <span id="filename" class="filename">файл не выбран</span>
+    </div>
+
+    <div class="control-group">
+      <span class="control-label">2. Индекс</span>
+      <button id="index-btn" class="primary">Индексировать</button>
+    </div>
+
+    <div class="control-group question-group">
+      <span class="control-label">3. Вопрос</span>
+      <input type="text" id="question" placeholder="Задайте вопрос по документам...">
+      <button id="ask-btn">Спросить</button>
+    </div>
+
+    <button id="clear-btn" class="secondary">Очистить консоль</button>
+    <span id="status" class="status"></span>
+  </div>
+
+  <div class="console-wrap">
+    <div class="console-label">Console</div>
+    <div id="console"></div>
+  </div>
+
+  <script src="/static/dashboard.js?v=2"></script>
+</body>
+</html>
